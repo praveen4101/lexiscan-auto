@@ -1,0 +1,16 @@
+# Ignore the Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Ignore large data files (GitHub has a 100MB limit)
+data/*.txt
+data/*.pdf
+data/*.zip
+
+# Ignore the trained models (they are usually large)
+models/*
+
+# OS specific files
+.DS_Store
+Thumbs.db

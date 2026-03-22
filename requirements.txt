@@ -1,0 +1,8 @@
+flask
+pytesseract
+pdf2image
+prettytable
+torch
+numpy
+pandas
+scikit-learn
